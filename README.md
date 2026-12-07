@@ -11,7 +11,7 @@ Choose one of the options below. Get the installation files from the [latest Git
 ### Tampermonkey
 
 1. Install [Tampermonkey](https://www.tampermonkey.net/) in your browser.
-2. Open the [`ultimate-speed-control.user.js` download](https://github.com/Nix-Fractal/youtube-ultimate-speed-control/releases/latest/download/ultimate-speed-control.user.js) and confirm installation in Tampermonkey.
+2. Open the [`ultimate-speed-control.user.js`](https://github.com/Nix-Fractal/youtube-ultimate-speed-control/releases/latest/download/ultimate-speed-control.user.js) and confirm installation in Tampermonkey.
 3. If the browser saves the file instead, open it in a text editor, copy its contents into a new script in the Tampermonkey dashboard, and save.
 
 ### Firefox 128+
